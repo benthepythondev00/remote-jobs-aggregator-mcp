@@ -1,0 +1,47 @@
+{
+  "name": "remote-jobs-aggregator-mcp",
+  "version": "1.0.0",
+  "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "remote-jobs-aggregator-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "remote-jobs",
+    "job-scraper",
+    "remoteok",
+    "remotive",
+    "weworkremotely",
+    "himalayas",
+    "jobicy",
+    "apify",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ],
+  "homepage": "https://apify.com/benthepythondev/remote-jobs-aggregator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/remote-jobs-aggregator-mcp.git"
+  },
+  "author": "benthepythondev00",
+  "files": [
+    "src/",
+    "python/",
+    "configs/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}

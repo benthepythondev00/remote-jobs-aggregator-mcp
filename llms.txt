@@ -1,0 +1,19 @@
+# Remote Jobs Scraper MCP Server (MIT)
+> Zero-dependency Node.js and Python MCP stdio server for Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards on Apify (`benthepythondev/remote-jobs-aggregator`, Actor ID `63S1FAqiY3UDqVEvb`).
+
+## Core URLs
+- [Apify Actor](https://apify.com/benthepythondev/remote-jobs-aggregator): Pay-per-event remote job aggregator across 7 keyless boards with employer-text eligibility proof.
+- [Hosted Apify MCP](https://mcp.apify.com/?actors=benthepythondev/remote-jobs-aggregator): Streamable HTTP MCP endpoint.
+- [GitHub MCP Wrapper Kit](https://github.com/benthepythondev00/remote-jobs-aggregator-mcp): MIT Node.js and Python stdio server, 8 client configs, tests.
+- [n8n & Make Workflow Templates](https://github.com/benthepythondev00/remote-jobs-aggregator-n8n-make-templates): Importable n8n JSON workflows and Make.com blueprints.
+
+## Tools
+- `search_remote_jobs`: Search 7 remote job boards with country eligibility (`eligibleFrom`), `usOnly`, `excludeHybrid`, `minSalaryUsd`, `visaSponsorshipOnly`, and `postedWithinDays`.
+- `monitor_new_remote_jobs`: Stateful `onlyNew: true` recurring monitor with `monitorId` and `firstRunMode` (`emitAll` or `seedOnly`).
+- `filter_eligible_remote_jobs`: Search and post-filter rows by `remote_scope` (`worldwide`, `restricted`, `unknown`), `requireEligibilityEvidence`, `requireSalary`, `companyContains`, or `platformIn`.
+- `summarize_remote_job_market`: Aggregate total jobs, unique companies, board distribution, `remote_scope` breakdown, hybrid count, visa sponsorship count, salary disclosure rate, and top eligible locations.
+
+## Verified Pricing (2026-12-25)
+- `apify-default-dataset-item`: $0.0045 Free ($4.50/1k) down to $0.0036 Gold ($3.60/1k).
+- `apify-actor-start`: $0.005 Free down to $0.004 Gold per GB.
+- `salary-extracted`: $0.003 Free down to $0.0024 Gold when salary is present.

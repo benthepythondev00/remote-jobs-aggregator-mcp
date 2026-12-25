@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/remote-jobs-aggregator",
+  "title": "Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards",
+  "description": "Aggregate deduplicated remote jobs from 7 keyless boards (Arbeitnow, Jobicy, Himalayas, RemoteOK, Remotive, Working Nomads, We Work Remotely) with employer-text eligibility proof (worldwide vs restricted), hybrid detection, visa sponsorship, salary USD conversion, and only-new monitoring.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/remote-jobs-aggregator-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/remote-jobs-aggregator",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/remote-jobs-aggregator",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify_token",
+      "description": "Apify API token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "remote-jobs-aggregator": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${input:apify_token}"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Remote Jobs Scraper MCP Wrapper Kit",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/remote-jobs-aggregator-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/remote-jobs-aggregator",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Event)",
+            "price": "0.0045",
+            "priceCurrency": "USD",
+            "description": "$0.0045 per remote job result ($4.50 per 1,000 results), plus $0.005 per GB actor start and $0.003 when salary is extracted on the Apify Free plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Starter / Bronze Plan (Pay per Event)",
+            "price": "0.00405",
+            "priceCurrency": "USD",
+            "description": "$0.00405 per remote job result ($4.05 per 1,000 results), plus $0.0045 per GB actor start and $0.0027 when salary is extracted on the Apify Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Scale / Silver Plan (Pay per Event)",
+            "price": "0.003825",
+            "priceCurrency": "USD",
+            "description": "$0.003825 per remote job result ($3.825 per 1,000 results), plus $0.00425 per GB actor start and $0.00255 when salary is extracted on the Apify Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Business / Gold Plan (Pay per Event)",
+            "price": "0.0036",
+            "priceCurrency": "USD",
+            "description": "$0.0036 per remote job result ($3.60 per 1,000 results), plus $0.004 per GB actor start and $0.0024 when salary is extracted on the Apify Gold plan."
+          }
+        ]
+      }
+    }
+  ]
+}
